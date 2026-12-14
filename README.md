@@ -28,8 +28,6 @@ I'm a software engineer based in Jakarta, Indonesia, with 2+ years of production
 ### Featured projects
 
 - [Chat Wrapped](https://github.com/AbdiJ09/chat-wrapped) — Privacy-first WhatsApp chat visualization and video generation.
-- [InvoKit](https://github.com/AbdiJ09/invokit) — Invoice management for freelancers.
-- [Tayang](https://github.com/AbdiJ09/tayang) — Cinema discovery application built with Flutter and Supabase.
 
 ### Let's connect
 
